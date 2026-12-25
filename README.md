@@ -2,7 +2,7 @@
 
 My portfolio site, served by Nginx inside a Docker container on an Ubuntu EC2 instance.
 
-**Live:** http://YOUR_PUBLIC_IP
+**Live:** http://13.234.21.202
 
 ## Run locally
 ```bash
