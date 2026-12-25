@@ -11,7 +11,7 @@ cd hello-from-Docker
 sudo docker build -t portfolio-website .
 sudo docker run -d -p 80:80 --restart unless-stopped --name portfolio portfolio-website
 ```
-Open http://localhost
+Open http://13.234.21.202
 
 ## Deploy on EC2
 1. Launch an Ubuntu t3.micro instance and allow inbound HTTP (port 80).
